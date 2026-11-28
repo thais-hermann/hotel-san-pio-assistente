@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Assistente virtual do Hotel San Pio. Consulte acomodações, tarifas e informações sobre hospedagem.">
+
+    <title>Hotel San Pio | Assistente Virtual</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="topo">
+
+        <div class="identidade">
+
+            <img
+                src="assets/logo-hotel.jpeg"
+                alt="Logo do Hotel San Pio"
+                class="logo-hotel"
+            >
+
+            <div class="identificacao-texto">
+                <h1>Hotel San Pio</h1>
+                <p>Experiência e hospitalidade</p>
+            </div>
+
+        </div>
+
+        <div class="status">
+            <span class="indicador-status"></span>
+            Atendimento disponível
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+        <section class="apresentacao">
+
+            <span class="etiqueta">SEJA BEM-VINDO</span>
+
+            <h2>Sua experiência começa aqui.</h2>
+
+            <p>
+                Estamos à disposição para ajudar você a planejar sua hospedagem.
+                Tire suas dúvidas e conheça nossos serviços.
+            </p>
+
+        </section>
+
+
+        <section class="chat">
+
+            <div class="chat-cabecalho">
+
+                <div class="avatar">
+                    <img
+                        src="assets/logo-hotel.jpeg"
+                        alt="Hotel San Pio"
+                    >
+                </div>
+
+                <div class="informacoes-assistente">
+                    <strong>Assistente San Pio</strong>
+                    <small>Atendimento virtual do hotel</small>
+                </div>
+
+                <div class="status-chat">
+                    <span></span>
+                    Online
+                </div>
+
+            </div>
+
+
+            <div id="mensagens" class="mensagens">
+
+                <div class="mensagem bot">
+
+                    <div class="bolha">
+                        Olá! Seja muito bem-vindo ao Hotel San Pio!
+
+                        É um prazer receber seu contato.
+
+                        Posso ajudar você com informações sobre nossas acomodações, tarifas, café da manhã, estacionamento, hospedagem de animais de estimação e solicitações de reserva.
+
+                        Também posso calcular uma estimativa do valor total da sua hospedagem.
+
+                        Como posso ajudar você hoje?
+                    </div>
+
+                    <small>Assistente virtual</small>
+
+                </div>
+
+            </div>
+
+
+            <div class="area-sugestoes">
+
+                <p>Como posso ajudar?</p>
+
+                <div class="sugestoes">
+
+                    <button type="button" onclick="enviarSugestao('Quero fazer uma reserva')">
+                        Fazer uma reserva
+                    </button>
+
+                    <button type="button" onclick="enviarSugestao('Quais são as acomodações?')">
+                        Acomodações
+                    </button>
+
+                    <button type="button" onclick="enviarSugestao('Quais são os valores das diárias?')">
+                        Tarifas
+                    </button>
+
+                    <button type="button" onclick="enviarSugestao('O café da manhã está incluso?')">
+                        Café da manhã
+                    </button>
+
+                    <button type="button" onclick="enviarSugestao('O hotel possui estacionamento?')">
+                        Estacionamento
+                    </button>
+
+                    <button type="button" onclick="enviarSugestao('Quero calcular o valor total da hospedagem')">
+                        Calcular hospedagem
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <form id="formularioChat" class="entrada">
+
+                <input
+                    type="text"
+                    id="campoMensagem"
+                    placeholder="Digite sua mensagem..."
+                    autocomplete="off"
+                    required
+                    aria-label="Digite sua mensagem"
+                >
+
+                <button type="submit" aria-label="Enviar mensagem">
+                    Enviar
+                    <span>➤</span>
+                </button>
+
+            </form>
+
+
+            <p class="aviso">
+                Atendimento demonstrativo. A disponibilidade e a confirmação
+                das reservas dependem da recepção do hotel.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>HOTEL SAN PIO</p>
+
+        <span>Hospitalidade e conforto para sua estadia.</span>
+
+        <small>Protótipo acadêmico de atendimento digital</small>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
